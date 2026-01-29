@@ -13,6 +13,10 @@
   --color-primary-end: #8f89ff;
 }
 
+button, a {
+ cursor: pointer;
+}
+
 @layer utilities {
   .gradient-primary {
     background: linear-gradient(to right, #84c4f3, #8f89ff);

@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCT RISK SOLUTIONS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body class="min-h-screen">
+    <header class="bg-white">
+      <nav class="max-w-8xl mx-auto px-6 py-2">
+        <div class="flex items-center justify-between">
+          <img
+            src="../assets/images/logo.svg"
+            alt="Logo"
+            class="h-[42px] md:h-[71px]"
+          />
+          <button onclick="toggleDrawer()">
+            <img
+              src="../assets/images/icons/menu.svg"
+              alt="Menu"
+              class="max-md:h-4"
+            />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Drawer -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden">
+      <!-- Backdrop -->
+      <div class="absolute inset-0 bg-black/20 bg-opacity-50" onclick="toggleDrawer()"></div>
+      
+      <!-- Drawer Panel -->
+      <div class="absolute right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 ease-in-out translate-x-full">
+        <div class="p-6">
+          <!-- Close Button -->
+          <button onclick="toggleDrawer()" class="absolute top-6 right-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+          
+          <!-- Navigation Links -->
+          <nav class="mt-12 space-y-4">
+            <a href="../index.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Home
+            </a>
+            <a href="./about-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              About Us
+            </a>
+            <a href="./costpro.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              COSTPRO
+            </a>
+            <a href="./portfolio-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Portfolio Management
+            </a>
+            <a href="./interest-rate-risk-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Interest Rate Risk Management
+            </a>
+            <a href="./liquidity-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Liquidity Management
+            </a>
+            <a href="./education-training.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Education & Training
+            </a>
+            <a href="./compliance-support.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Compliance Support
+            </a>
+            <a href="./community-participation.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Community Participation
+            </a>
+            <a href="./cuso-owners.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              CUSO Owners
+            </a>
+            <a href="./contact-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Contact Us
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-[#F2FAFF] py-8 md:py-12">
+      <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8 md:gap-12 px-4 md:px-0">
+        <div class="order-2 md:order-1">
+          <img
+            src="../assets/images/interest-management/img.png"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto"
+          />
+        </div>
+        <div class="order-1 md:order-2">
+          <div class="max-w-xl space-y-4">
+            <p
+              class="text-gradient-primary uppercase font-montserrat font-semibold text-2xl md:text-5xl"
+            >
+              LIQUIDITY MANAGEMENT SUITE
+            </p>
+            <p
+              class="uppercase text-gradient-primary font-poppins font-semibold text-sm md:text-base"
+            >
+              Smart tools for proactive liquidity management.
+            </p>
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              TCT Risk Solutions' Liquidity Suite combines two powerful
+              tools—Cash Flow Tracking and the 12-Month Liquidity Shock
+              Test—these tools give credit unions the insights they need to
+              manage liquidity with confidence. Together, they deliver a clear,
+              forward-looking view of cash flow, funding needs, and regulatory
+              compliance.
+            </p>
+
+            <div class="flex justify-start items-center">
+              <button
+                class="font-poppins text-base gradient-primary text-[#fff] font-semibold py-4 px-10 hover:opacity-90 transition duration-300 mt-5 w-full sm:w-auto"
+              >
+                Start Free Trial
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mx-auto py-8 md:py-12 px-4 md:px-0">
+      <div class="space-y-4">
+        <p
+          class="text-center text-gradient-primary uppercase font-montserrat font-semibold text-2xl md:text-4xl"
+        >
+          CASH FLOW ANALYSIS TOOL
+        </p>
+
+        <p
+          class="text-center font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+        >
+          Turn raw data into actionable insights.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-4">
+          <div
+            class="rounded-lg py-4 md:py-6 space-y-2 md:space-y-4 bg-[#F2F8FF] flex flex-col justify-center items-center p-2 md:p-4"
+          >
+            <img
+              src="./../assets/images/icons/big-data-analytics.svg"
+              alt=""
+              class="w-10 md:w-12"
+            />
+            <p class="text-gradient-primary font-poppins text-xs md:text-base text-center">
+              Transforms daily liquidity data into clear visuals and analytics
+            </p>
+          </div>
+          <div
+            class="rounded-lg py-4 md:py-6 space-y-2 md:space-y-4 bg-[#F2F8FF] flex flex-col justify-center items-center p-2 md:p-4"
+          >
+            <img
+              src="./../assets/images/icons/money-bill-wave.svg"
+              alt=""
+              class="w-10 md:w-12"
+            />
+            <p class="text-gradient-primary font-poppins text-xs md:text-base text-center">
+              Provides an instant snapshot of cash flow trends and liquidity
+              needs
+            </p>
+          </div>
+          <div
+            class="rounded-lg py-4 md:py-6 space-y-2 md:space-y-4 bg-[#F2F8FF] flex flex-col justify-center items-center p-2 md:p-4"
+          >
+            <img
+              src="./../assets/images/icons/guide-alt.svg"
+              alt=""
+              class="w-10 md:w-12"
+            />
+            <p class="text-gradient-primary text-xs md:text-base text-center">
+              Guides investment strategies, deposit management, and policy
+              decisions
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-[#F2F8FF] py-8 md:py-12">
+      <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 container mx-auto px-4 md:px-0">
+        <div class="order-2 md:order-1">
+          <div class="space-y-4">
+            <p
+              class="text-gradient-primary uppercase font-montserrat font-semibold text-2xl md:text-4xl"
+            >
+              12-Month Liquidity Shock Test
+            </p>
+
+            <div class="space-y-3">
+              <p
+                class="text-gradient-primary font-poppins font-semibold text-sm md:text-base"
+              >
+                Plan ahead with confidence.
+              </p>
+              <div class="space-y-1">
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Models the impact of multiple "what-if" scenarios on
+                    liquidity
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Forecasts how lending and cash management decisions affect
+                    funding
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Helps credit unions meet NCUA requirements for balance sheet
+                    cushion monitoring
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              With the Liquidity Suite, credit unions can move beyond
+              compliance—gaining the tools to anticipate challenges, strengthen
+              balance sheets, and serve members more effectively.
+            </p>
+          </div>
+        </div>
+
+        <div class="order-1 md:order-2">
+          <img
+            src="../assets/images/portfolio-management/img-3.svg"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="py-8 md:py-12">
+      <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 container mx-auto px-4 md:px-0">
+        <div class="order-2 md:order-1">
+          <img
+            src="../assets/images/portfolio-management/img-3.svg"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto"
+          />
+        </div>
+        
+        <div class="order-1 md:order-2">
+          <div class="space-y-4">
+            <p
+              class="text-gradient-primary uppercase font-montserrat font-semibold text-2xl md:text-4xl"
+            >
+              Concentration Risk Tool
+            </p>
+
+              <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+This tool provides credit union management with a simple, straightforward way to manage concentration risk within the loan portfolio while supporting safe, sustainable growth.
+            </p>
+
+            <div class="space-y-3">
+              <div class="space-y-1">
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+                  >
+                  Uses a statistically based algorithm to evaluate Probability of Loss and Loss Given Default (LGD)
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+                  >Guides portfolio diversification while protecting against over-concentration in higher-risk loan types
+
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base "
+                  >
+                   Enables management to balance growth and risk using clear, data-driven insights
+                  </p>
+                </div>
+
+                 <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base "
+                  >
+                   Integrates with other TCT tools to help strengthen earnings performance and safely expand loan offerings to members
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+          
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gradient-primary">
+      <div class="py-12 text-center gradient-primary-1">
+        <p class="text-white font-montserrat font-medium">
+          TCT Risk Solutions @ All rights reserved.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleDrawer() {
+        const drawer = document.getElementById('sideDrawer');
+        drawer.classList.toggle('hidden');
+        
+        // Add animation class when drawer is shown
+        if (!drawer.classList.contains('hidden')) {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-0');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-full');
+        } else {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-full');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-0');
+        }
+      }
+    </script>
+  </body>
+</html>

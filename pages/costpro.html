@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCT RISK SOLUTIONS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body class="min-h-screen">
+    <header class="bg-white">
+      <nav class="max-w-8xl mx-auto px-6 py-2">
+        <div class="flex items-center justify-between">
+          <img
+            src="../assets/images/logo.svg"
+            alt="Logo"
+            class="h-[42px] md:h-[71px]"
+          />
+          <button onclick="toggleDrawer()">
+            <img
+              src="../assets/images/icons/menu.svg"
+              alt="Menu"
+              class="max-md:h-4"
+            />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Drawer -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden">
+      <!-- Backdrop -->
+      <div class="absolute inset-0 bg-black/20 bg-opacity-50" onclick="toggleDrawer()"></div>
+      
+      <!-- Drawer Panel -->
+      <div class="absolute right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 ease-in-out translate-x-full">
+        <div class="p-6">
+          <!-- Close Button -->
+          <button onclick="toggleDrawer()" class="absolute top-6 right-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+          
+          <!-- Navigation Links -->
+          <nav class="mt-12 space-y-4">
+            <a href="../index.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Home
+            </a>
+            <a href="./about-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              About Us
+            </a>
+            <a href="./costpro.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              COSTPRO
+            </a>
+            <a href="./portfolio-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Portfolio Management
+            </a>
+            <a href="./interest-rate-risk-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Interest Rate Risk Management
+            </a>
+            <a href="./liquidity-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Liquidity Management
+            </a>
+            <a href="./education-training.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Education & Training
+            </a>
+            <a href="./compliance-support.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Compliance Support
+            </a>
+            <a href="./community-participation.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Community Participation
+            </a>
+            <a href="./cuso-owners.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              CUSO Owners
+            </a>
+            <a href="./contact-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Contact Us
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <div class="relative h-[50vh] md:h-[70vh] bg-white">
+      <div class="absolute inset-0">
+        <div class="flex items-center h-full px-4 md:px-10">
+          <div class="max-w-2xl space-y-3 md:space-y-4">
+            <h1
+              class="text-gradient-primary uppercase font-montserrat font-bold text-3xl md:text-5xl"
+            >
+              CostPro Suite
+            </h1>
+            <p class="text-sm md:text-base font-montserrat font-thin">
+              A powerful collection of tools that accurately measures costs
+              leading to profitable rates and returns on loans and deposits for
+              your credit union.
+            </p>
+            <p class="text-sm md:text-base text-[#054F7C] font-semibold">
+              Loan Pricing Tool | Deposit Pricing Tool | Budgeting Tool |
+              CostPro Report
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="max-w-7xl mx-auto py-8 md:py-12 grid grid-cols-1 md:grid-cols-2 items-center gap-5 px-4 md:px-0"
+    >
+      <div class="order-2 md:order-1">
+        <img
+          src="../assets/images/costpro/img.svg"
+          alt=""
+          class="max-w-[350px] md:max-w-[450px] mx-auto"
+        />
+      </div>
+      <div class="order-1 md:order-2 space-y-3 md:space-y-4">
+        <p
+          class="text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl"
+        >
+          Risk-Based Loan Pricing Tool
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          Increase your loan yield by as much as 0.75% annually.
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          The TCT Risk Based Pricing System expands the ability to increase
+          yield with higher risk loans, enhances earnings and builds equity.
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          It quantifies all lending costs in four categories
+        </p>
+        <div class="max-w-lg grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Cost of funds
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Loan Operations
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Collections
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Charge-offs
+            </p>
+          </div>
+        </div>
+
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          TCT Risk Based Pricing assures that your credit union has an accurate
+          measurement of costs, applies costs accurately to loan volume and sets
+          rates that will cover all costs and feed equity. It is a vital
+          component of a vibrant ALM management plan.
+        </p>
+
+        <button
+          class="font-montserrat border border-[#054F7C] text-sm text-[#054F7C] font-semibold py-2 px-10 hover:opacity-90 transition duration-300 mt-5 w-full sm:w-auto"
+        >
+          Get started
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-[#F2FAFF] py-8 md:py-12">
+      <div
+        class="max-w-4xl mx-auto flex flex-col justify-center items-center gap-6 md:gap-8 px-4 md:px-0"
+      >
+        <p
+          class="text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl text-center"
+        >
+          Deposit Pricing Tool
+        </p>
+        <p
+          class="max-w-xl text-center font-montserrat text-[#414141] font-[200] text-lg md:text-2xl"
+        >
+          Don't "follow the pack" on deposit rates. Make your own informed
+          decisions.
+        </p>
+        <p
+          class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+        >
+          This online tool uses a statistically derived algorithm to guide your
+          deposit pricing decisions. Based on your liquidity, loan-to-share
+          ratios and member deposit patterns, this helps you set a dividend
+          payout ratio. The tool then assists you to distribute that total cost
+          of funds across each deposit type.
+        </p>
+        <p
+          class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+        >
+          Our Dividend Payout Ratio moves credit unions away from peer and
+          market comparisons and instead determines deposit pricing based on the
+          internal strategies and ALM position.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="max-w-7xl mx-auto py-8 md:py-12 grid grid-cols-1 md:grid-cols-2 items-center gap-5 px-4 md:px-0"
+    >
+      <div class="space-y-3 md:space-y-4 order-1">
+        <p
+          class="text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl"
+        >
+          Budgeting TooL
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          A personalized tool that automatically ties your budget to your ALCO
+          and board meetings.
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          The TCT Budgeting Tool is comprised of four distinct functions.
+        </p>
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          It quantifies all lending costs in four categories
+        </p>
+        <div class="max-w-lg grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Cost of funds
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Loan Operations
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Collections
+            </p>
+          </div>
+          <div class="flex gap-2 items-center">
+            <img
+              src="../assets/images/icons/check-fill.svg"
+              alt=""
+              class="h-7 md:h-9"
+            />
+            <p class="font-montserrat font-[500] text-sm md:text-base">
+              Charge-offs
+            </p>
+          </div>
+        </div>
+
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          The merging of these functions creates a user-friendly tool to create,
+          monitor and report on your budget, equity and profitability. An ALCO
+          agenda/minutes tool is imbedded to make preparing for ALCO simple and
+          straightforward.
+        </p>
+
+        <p
+          class="font-montserrat font-[300] text-[#414141] text-sm md:text-base"
+        >
+          The Budgeting Tool also includes a Key Financial Indicators (KFI) page
+          that updates automatically each month to provide a powerful analysis
+          of your credit union's performance.
+        </p>
+
+        <button
+          class="font-montserrat border border-[#054F7C] text-sm text-[#054F7C] font-semibold py-2 px-10 hover:opacity-90 transition duration-300 mt-5 w-full sm:w-auto"
+        >
+          Get started
+        </button>
+      </div>
+
+      <div class="flex justify-end order-2">
+        <img
+          src="../assets/images/costpro/img-2.svg"
+          alt=""
+          class="max-w-[350px] md:max-w-[450px] mx-auto"
+        />
+      </div>
+    </div>
+
+    <div class="bg-[#F2FAFF] py-8 md:py-12">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-10 px-4 md:px-0"
+      >
+        <div class="flex items-center justify-center order-2 md:order-1">
+          <img
+            src="../assets/images/costpro/img-3.svg"
+            alt=""
+            class="max-w-xs md:max-w-xs"
+          />
+        </div>
+        <div
+          class="max-w-4xl mx-auto space-y-4 md:space-y-8 order-1 md:order-2"
+        >
+          <p
+            class="text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl"
+          >
+            CostPro Report
+          </p>
+
+          <p
+            class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+          >
+            Know your costs and how they impact your credit union.
+          </p>
+          <p
+            class="font-montserrat text-[#414141] font-[300] text-xs md:text-sm"
+          >
+            Using a unique effortization system, tied to Activity Based Costing,
+            this online tool assigns costs derived from your 5300 report to the
+            five primary functional areas of your credit union. This full
+            attribution system shows you where you are spending your money and
+            how it impacts your overall efficiency. Ten running quarterly
+            reports are maintained to allow for trend analysis and comparisons
+            over time.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="py-8 md:py-12 max-w-5xl mx-auto px-4 md:px-0">
+      <p
+        class="text-center text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl mb-4"
+      >
+        Let us answer your questions
+      </p>
+
+      <p
+        class="mb-6 md:mb-8 max-w-xl mx-auto text-center font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+      >
+        Do you want to see more detailed analytics or have a specific question?
+        Use this contact form and we'll get in touch.
+      </p>
+
+      <div class="space-y-4 md:space-y-5">
+        <input
+          type="text"
+          placeholder="Your Email"
+          class="flex flex-row w-full items-center p-3 gap-4 border border-[#BEBEBE] rounded-md focus:outline-none focus:border-[#054F7C] transition-colors text-sm md:text-base"
+        />
+
+        <div class="space-y-4 md:space-y-5">
+          <p
+            class="text-gradient-primary font-poppins font-semibold text-sm md:text-base"
+          >
+            What do you want to know more about?
+          </p>
+          <div class="flex flex-wrap max-w-md gap-2">
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                All Services</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Loan and Deposit Pricing</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Budgeting</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                CECL</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Interest Rate Risk Management</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Compliance</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Other Solutions</label
+              >
+            </div>
+          </div>
+        </div>
+        <div>
+          <textarea
+            name=""
+            id=""
+            placeholder="Tell us about your credit union and how we can help"
+            rows="4"
+            class="w-full p-3 border border-[#BEBEBE] rounded-md focus:outline-none focus:border-[#054F7C] transition-colors resize-none text-sm md:text-base"
+          ></textarea>
+        </div>
+        <div class="flex items-center justify-center">
+          <button
+            class="font-montserrat border rounded min-w-[150px] border-[#054F7C] text-sm text-[#054F7C] font-semibold py-2 px-10 hover:opacity-90 transition duration-300"
+          >
+            SEND
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="gradient-primary">
+      <div class="py-12 text-center gradient-primary-1">
+        <p class="text-white font-montserrat font-medium">
+          TCT Risk Solutions @ All rights reserved.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleDrawer() {
+        const drawer = document.getElementById('sideDrawer');
+        drawer.classList.toggle('hidden');
+        
+        // Add animation class when drawer is shown
+        if (!drawer.classList.contains('hidden')) {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-0');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-full');
+        } else {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-full');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-0');
+        }
+      }
+    </script>
+  </body>
+</html>

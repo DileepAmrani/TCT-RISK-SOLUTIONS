@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@theme {
+  --color-clifford: #da373d;
+  --font-montserrat: "Montserrat", system-ui, sans-serif;
+  --font-poppins: "Poppins", system-ui, sans-serif;
+}
+
+/* Define custom colors for Tailwind */
+:root {
+  --color-primary-start: #84c4f3;
+  --color-primary-end: #8f89ff;
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(to right, #84c4f3, #8f89ff);
+  }
+
+  .gradient-primary-1 {
+    background: linear-gradient(to right, #84c4f3 10%, #8f89ff 100%);
+  }
+
+  .hover\:gradient-primary:hover {
+    background: linear-gradient(to right, #84c4f3, #8f89ff);
+  }
+
+  .border-gradient-primary {
+    position: relative;
+    background:
+      linear-gradient(white, white) padding-box,
+      linear-gradient(to right, #84c4f3, #8f89ff) border-box;
+    border: 1px solid transparent;
+    background-clip: padding-box, border-box;
+  }
+
+  .border-gradient-primary:hover {
+    background:
+      linear-gradient(#eff6ff, #eff6ff) padding-box,
+      linear-gradient(to right, #84c4f3, #8f89ff) border-box;
+    background-clip: padding-box, border-box;
+  }
+  .text-gradient-primary {
+    background: linear-gradient(180deg, #84c4f3 -92.48%, #2a2594 160.04%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .group:hover .text-gradient-primary {
+    background: none;
+    -webkit-background-clip: unset;
+    -webkit-text-fill-color: white;
+    background-clip: unset;
+    color: white;
+  }
+}
+
+/* Carousel Animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
+
+/* Additional global styles can be added here */
+
+/* List with checkmark icon */
+.list-checkmark {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-checkmark li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.list-checkmark li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.25rem;
+  width: 1rem;
+  height: 1rem;
+  background-image: url('../assets/images/icons/check-fill-round.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .list-checkmark li::before {
+    width: 1.25rem;
+    height: 1.25rem;
+    top: 0.125rem;
+  }
+}

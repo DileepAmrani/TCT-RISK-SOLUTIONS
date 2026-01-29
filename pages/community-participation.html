@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCT RISK SOLUTIONS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body class="min-h-screen">
+    <header class="bg-white">
+      <nav class="max-w-8xl mx-auto px-6 py-2">
+        <div class="flex items-center justify-between">
+          <img
+            src="../assets/images/logo.svg"
+            alt="Logo"
+            class="h-[42px] md:h-[71px]"
+          />
+          <button onclick="toggleDrawer()">
+            <img
+              src="../assets/images/icons/menu.svg"
+              alt="Menu"
+              class="max-md:h-4"
+            />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Drawer -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden">
+      <!-- Backdrop -->
+      <div class="absolute inset-0 bg-black/20 bg-opacity-50" onclick="toggleDrawer()"></div>
+      
+      <!-- Drawer Panel -->
+      <div class="absolute right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 ease-in-out translate-x-full">
+        <div class="p-6">
+          <!-- Close Button -->
+          <button onclick="toggleDrawer()" class="absolute top-6 right-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+          
+          <!-- Navigation Links -->
+          <nav class="mt-12 space-y-4">
+            <a href="../index.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Home
+            </a>
+            <a href="./about-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              About Us
+            </a>
+            <a href="./costpro.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              COSTPRO
+            </a>
+            <a href="./portfolio-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Portfolio Management
+            </a>
+            <a href="./interest-rate-risk-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Interest Rate Risk Management
+            </a>
+            <a href="./liquidity-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Liquidity Management
+            </a>
+            <a href="./education-training.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Education & Training
+            </a>
+            <a href="./compliance-support.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Compliance Support
+            </a>
+            <a href="./community-participation.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Community Participation
+            </a>
+            <a href="./cuso-owners.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              CUSO Owners
+            </a>
+            <a href="./contact-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Contact Us
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <div class="relative bg-white py-12">
+      <div
+        class="max-w-3xl space-y-5 px-4 mx-auto flex flex-col justify-center"
+      >
+        <h1
+          class="uppercase text-center text-gradient-primary font-montserrat font-bold text-3xl md:text-5xl"
+        >
+          Community Participation Loan Marketplace
+        </h1>
+
+        <p
+          class="text-center font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+        >
+          At TCT Risk Solutions, we specialize in delivering comprehensive
+          compliance support tailored to the needs of local credit unions. Our
+          core services include:
+        </p>
+      </div>
+    </div>
+
+
+    <div class="py-8 md:py-12">
+      <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12 container mx-auto px-4 md:px-0">
+        <div class="order-2 md:order-1">
+          <div class="space-y-4">
+        
+             <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              Participation loans are a proven strategy for managing risk, enhancing liquidity, and driving sustainable growth. Loan demand varies significantly by region, creating imbalances in funding and lending opportunities across the credit union industry. By sharing loans, credit unions can work together to improve portfolio performance, stabilize liquidity, and generate additional income.
+            </p>
+
+             <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+The TCT Risk Solutions Community Participation Loan (CPL) Marketplace delivers a secure, easy-to-use platform that connects credit unions of all sizes to trusted participation opportunities nationwide. CPL simplifies the process of buying and selling loan participations—helping you expand lending capacity, reduce concentration risk, and optimize returns.
+            </p>
+
+
+            <div class="space-y-3">
+              <p
+                class="uppercase font-poppins font-semibold text-sm md:text-base"
+              >
+                Why Choose CPL?
+              </p>
+              <div class="space-y-1">
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill-round.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Simple access and navigation – Quick, intuitive sign-in and onboarding
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill-round.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                Flexible participation control – Customize participation levels to meet your strategy
+                  </p>
+                </div>
+                <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill-round.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Built-in due diligence – Supports regulatory compliance and sound risk management
+                  </p>
+                </div>
+                 <div class="flex gap-2 items-center">
+                  <img
+                    src="../assets/images/icons/check-fill-round.svg"
+                    alt=""
+                    class="h-4 md:h-5"
+                  />
+                  <p
+                    class="font-montserrat text-[#414141] font-[300] text-sm md:text-base text-center"
+                  >
+                    Centralized tracking and documentation – Manage the full lifecycle in one system
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+            CPL strengthens collaboration among credit unions while supporting smarter decision-making and stronger performance.
+            </p>
+          </div>
+        </div>
+
+        <div class="order-1 md:order-2">
+          <img
+            src="../assets/images/portfolio-management/img-3.svg"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto"
+          />
+        </div>
+      </div>
+    </div>
+
+
+    <div class="py-8 md:py-12 max-w-5xl mx-auto px-4 md:px-0">
+      <p
+        class="text-center text-gradient-primary uppercase font-montserrat font-bold text-2xl md:text-4xl mb-4"
+      >
+        Let us answer your questions
+      </p>
+
+      <p
+        class="mb-6 md:mb-8 max-w-xl mx-auto text-center font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+      >
+        Do you want to see more detailed analytics or have a specific question?
+        Use this contact form and we'll get in touch.
+      </p>
+
+      <div class="space-y-4 md:space-y-5">
+        <input
+          type="text"
+          placeholder="Your Email"
+          class="flex flex-row w-full items-center p-3 gap-4 border border-[#BEBEBE] rounded-md focus:outline-none focus:border-[#054F7C] transition-colors text-sm md:text-base"
+        />
+
+        <div class="space-y-4 md:space-y-5">
+          <p
+            class="text-gradient-primary font-poppins font-semibold text-sm md:text-base"
+          >
+            What do you want to know more about?
+          </p>
+          <div class="flex flex-wrap max-w-md gap-2">
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                All Services</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Loan and Deposit Pricing</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Budgeting</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                CECL</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Interest Rate Risk Management</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Compliance</label
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <input
+                type="checkbox"
+                name=""
+                id=""
+                class="w-4 h-4 text-[#054F7C] border-gray-300 rounded focus:ring-[#054F7C]"
+              />
+              <label
+                for=""
+                class="text-[#4D4D4D] font-poppins text-xs md:text-sm"
+              >
+                Other Solutions</label
+              >
+            </div>
+          </div>
+        </div>
+        <div>
+          <textarea
+            name=""
+            id=""
+            placeholder="Tell us about your credit union and how we can help"
+            rows="4"
+            class="w-full p-3 border border-[#BEBEBE] rounded-md focus:outline-none focus:border-[#054F7C] transition-colors resize-none text-sm md:text-base"
+          ></textarea>
+        </div>
+        <div class="flex items-center justify-center">
+          <button
+            class="font-montserrat border rounded min-w-[150px] border-[#054F7C] text-sm text-[#054F7C] font-semibold py-2 px-10 hover:opacity-90 transition duration-300"
+          >
+            SEND
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gradient-primary">
+      <div class="py-12 text-center gradient-primary-1">
+        <p class="text-white font-montserrat font-medium">
+          TCT Risk Solutions @ All rights reserved.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleDrawer() {
+        const drawer = document.getElementById('sideDrawer');
+        drawer.classList.toggle('hidden');
+        
+        // Add animation class when drawer is shown
+        if (!drawer.classList.contains('hidden')) {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-0');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-full');
+        } else {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-full');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-0');
+        }
+      }
+    </script>
+  </body>
+</html>

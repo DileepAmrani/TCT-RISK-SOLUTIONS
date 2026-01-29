@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TCT RISK SOLUTIONS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body class="min-h-screen">
+    <header class="bg-white">
+      <nav class="max-w-8xl mx-auto px-6 py-2">
+        <div class="flex items-center justify-between">
+          <img
+            src="../assets/images/logo.svg"
+            alt="Logo"
+            class="h-[42px] md:h-[71px]"
+          />
+          <button onclick="toggleDrawer()">
+            <img
+              src="../assets/images/icons/menu.svg"
+              alt="Menu"
+              class="max-md:h-4"
+            />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Side Drawer -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden">
+      <!-- Backdrop -->
+      <div class="absolute inset-0 bg-black/20 bg-opacity-50" onclick="toggleDrawer()"></div>
+      
+      <!-- Drawer Panel -->
+      <div class="absolute right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 ease-in-out translate-x-full">
+        <div class="p-6">
+          <!-- Close Button -->
+          <button onclick="toggleDrawer()" class="absolute top-6 right-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+          
+          <!-- Navigation Links -->
+          <nav class="mt-12 space-y-4">
+            <a href="../index.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Home
+            </a>
+            <a href="./about-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              About Us
+            </a>
+            <a href="./costpro.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              COSTPRO
+            </a>
+            <a href="./portfolio-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Portfolio Management
+            </a>
+            <a href="./interest-rate-risk-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Interest Rate Risk Management
+            </a>
+            <a href="./liquidity-management.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Liquidity Management
+            </a>
+            <a href="./education-training.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Education & Training
+            </a>
+            <a href="./compliance-support.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Compliance Support
+            </a>
+            <a href="./community-participation.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Community Participation
+            </a>
+            <a href="./cuso-owners.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              CUSO Owners
+            </a>
+            <a href="./contact-us.html" class="block py-3 px-4 text-lg font-montserrat text-[#2C2E35] hover:bg-[#F8F9FA] rounded-lg transition-colors">
+              Contact Us
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <!-- Hero Section -->
+    <div class="relative bg-white py-12">
+      <div
+        class="max-w-4xl space-y-5 px-4 mx-auto flex flex-col justify-center"
+      >
+        <h1
+          class="uppercase text-center text-gradient-primary font-montserrat font-bold text-3xl md:text-5xl"
+        >
+          Education and Training
+        </h1>
+        <p
+          class="text-center text-gradient-primary font-poppins font-semibold text-sm"
+        >
+          Empowering Credit Unions Through Knowledge
+        </p>
+        <p
+          class="text-center font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+        >
+          At TCT, we provide up-to-date training that equips credit union
+          professionals with the skills and expertise necessary for efficient
+          operations, effective risk management, and long-term success. Our
+          training can be delivered in person, via live web sessions, or through
+          on-demand recordings designed to fit your team’s needs and schedule.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-[#F2F8FF] py-8 md:py-12">
+      <div
+        class="flex flex-col md:flex-row md:justify-between gap-8 md:gap-12 container mx-auto px-4 md:px-0"
+      >
+        <div class="order-2 md:order-1 space-y-4 max-w-xl">
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              Staff Training
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              Give your team the knowledge and tools to excel in every aspect of
+              credit union operations. Training topics include:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Loan underwriting best practices
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+                >
+                  Risk management techniques and strategies
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Effective pricing methodologies
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Managing key risk areas such as credit, liquidity, interest
+                  rate, and concentration risk
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Leadership and professional development including Situational
+                  Leadership, Goal Setting, and motivational leadership
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              Board Training
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              Strengthen your board’s ability to lead with confidence. Training
+              for volunteer board members covers:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Financial literacy fundamentals
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Reading and interpreting financial statements
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Understanding key performance indicators
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Developing strategies and setting long-term goals
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              ALCO Support
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              Ensure your Asset and Liability Committee (ALCO) have the
+              expertise to make informed decisions. Training focuses on:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Comprehensive financial analysis
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Pricing strategies aligned with market conditions
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Cash flow management and balance sheet oversight
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 md:order-2 flex flex-col justify-end items-center">
+          <img
+            src="../assets/images/logo.svg"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-[#F2F8FF] py-8 md:py-12">
+      <div
+        class="flex flex-col md:flex-row md:justify-between gap-8 md:gap-12 container mx-auto px-4 md:px-0"
+      >
+        <div class="order-1 md:order-2 space-y-4 max-w-xl">
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              Examiner & Auditor Education
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              TCT also partners with regulators and auditors, offering targeted
+              training in:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Key risk management areas for federal and state examiners
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+                >
+                  Emerging trends in financial and risk management for auditors
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              Financial Literacy that Builds Stronger Members
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              Give your members the knowledge and confidence to take control of
+              their financial future with TCT’s four-part financial literacy
+              program. Your credit union can:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Provide members with engaging video instruction
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Use ready-to-go support materials for simple delivery
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Teach effective money management and budgeting skills
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Help members avoid financial pitfalls
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Build stronger, more responsible borrowers
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <p
+              class="text-gradient-primary font-poppins font-semibold text-sm md:text-xl"
+            >
+              Webinars
+            </p>
+
+            <p
+              class="font-montserrat text-[#414141] font-[300] text-sm md:text-base"
+            >
+              TCT’s webinar series keeps your credit union informed on the
+              topics that matter most. Each session is designed to provide
+              insights you can put into action. With TCT webinars, your team
+              will:
+            </p>
+
+            <ul class="list-checkmark space-y-2.5">
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Gain fresh perspectives on emerging risks
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Learn proven strategies and best practices
+                </p>
+              </li>
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Stay current on key credit union performance issues
+                </p>
+              </li>
+
+              <li>
+                <p
+                  class="ml-2 font-montserrat text-[#414141] font-[300] text-sm"
+                >
+                  Access practical tools that drive results
+                </p>
+              </li>
+            </ul>
+
+            <div class="flex items-center w-full">
+              <!-- Left dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+
+              <!-- Line -->
+              <div class="flex-1 h-[1.5px] gradient-primary"></div>
+
+              <!-- Right dot -->
+              <span class="w-2 h-2 rounded-full gradient-primary"></span>
+            </div>
+          </div>
+
+          <button
+            class="text-[#054F7C] text-xs md:text-sm font-semibold py-2 px-6 md:px-8 border-2 border-gradient-primary hover:bg-blue-50 transition duration-300 h-10 md:h-12 w-full sm:w-auto"
+          >
+            Webinar/Newsletter Sign-Up
+          </button>
+        </div>
+
+        <div class="order-2 md:order-1">
+          <img
+            src="../assets/images/education-training/img.png"
+            alt=""
+            class="max-w-[350px] md:max-w-[550px] mx-auto rounded-xl"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="gradient-primary">
+      <div class="py-12 text-center gradient-primary-1">
+        <p class="text-white font-montserrat font-medium">
+          TCT Risk Solutions @ All rights reserved.
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function toggleDrawer() {
+        const drawer = document.getElementById('sideDrawer');
+        drawer.classList.toggle('hidden');
+        
+        // Add animation class when drawer is shown
+        if (!drawer.classList.contains('hidden')) {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-0');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-full');
+        } else {
+          drawer.querySelector('.absolute.right-0').classList.add('translate-x-full');
+          drawer.querySelector('.absolute.right-0').classList.remove('translate-x-0');
+        }
+      }
+    </script>
+  </body>
+</html>
